@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
+  <meta name="description" content="Cybersecurity project hub focused on threat detection, alert triage and incident response.">
+  <title>Jordan Rivera — Cybersecurity Project Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Jordan Rivera home">
+        <span class="brand-mark">JR<span>_</span></span>
+        <span class="brand-name">JORDAN RIVERA <small>SECURITY LAB</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#competitions">Competitions</a>
+        <a href="#learning">Learning</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> BLUE TEAM • SOC ANALYST PATH</div>
+          <h1>Finding the signal<br>in the <span class="accent-text">noise.</span></h1>
+          <p class="hero-lede">I build and break small security labs to understand attacker behavior—and how defenders detect it.</p>
+          <p class="hero-detail">Focused on SIEM monitoring, phishing analysis, alert triage and clear incident reporting.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#contact">Connect with me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-links" aria-label="Profile links">
+            <a href="#" data-placeholder="GitHub profile URL">GitHub <span>↗</span></a>
+            <a href="#" data-placeholder="LinkedIn profile URL">LinkedIn <span>↗</span></a>
+            <a href="#" data-placeholder="TryHackMe profile URL">TryHackMe <span>↗</span></a>
+            <a href="#" data-placeholder="Blog / write-ups URL">Write-ups <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Illustrative security operations console">
+          <div class="console-window">
+            <div class="console-top"><div class="window-dots"><i></i><i></i><i></i></div><span>LAB / DETECTION STATUS</span><span class="console-live"><b></b> SIMULATED</span></div>
+            <div class="console-body">
+              <div class="console-line"><span class="prompt">sec@lab:~$</span> tail -f /var/log/security.log</div>
+              <div class="log-line"><span class="log-time">09:41:02</span> <span class="log-info">INFO</span> Agent connected: WIN-CLIENT-01</div>
+              <div class="log-line"><span class="log-time">09:41:07</span> <span class="log-warn">WARN</span> Repeated authentication failures</div>
+              <div class="log-line"><span class="log-time">09:41:09</span> <span class="log-alert">ALERT</span> Threshold exceeded · review event</div>
+              <div class="console-rule"></div>
+              <div class="console-metrics"><div><small>EVENTS REVIEWED</small><strong>1,248</strong></div><div><small>DETECTIONS</small><strong class="metric-green">04</strong></div><div><small>STATUS</small><strong class="metric-amber">REVIEW</strong></div></div>
+              <div class="console-progress"><span></span></div>
+              <div class="console-foot"><span>DETECTION WORKFLOW</span><span>COLLECT → TRIAGE → REPORT</span></div>
+            </div>
+          </div>
+          <div class="visual-tag tag-top"><span class="tag-icon">⌁</span> LOG ANALYSIS</div>
+          <div class="visual-tag tag-bottom"><span class="tag-icon">◈</span> DETECTION ENGINEERING</div>
+          <div class="hero-grid-lines" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>PROJECT-DRIVEN LEARNING</span><span class="hero-bottom-line"></span><span>DEFENSE • INVESTIGATION • DOCUMENTATION</span></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">01 / FIELD NOTES</div><h2>Selected <span class="accent-text">projects.</span></h2></div>
+          <p>Hands-on investigations, detection experiments and repeatable workflows. Open a case to explore the method, findings and supporting evidence.</p>
+        </div>
+        <div class="project-toolbar">
+          <span class="toolbar-label">PROJECT ARCHIVE <b>03</b></span>
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button class="filter-button active" data-filter="all">All work</button>
+            <button class="filter-button" data-filter="detection">Detection</button>
+            <button class="filter-button" data-filter="analysis">Analysis</button>
+            <button class="filter-button" data-filter="response">Incident response</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured" data-category="detection response">
+            <div class="project-art art-soc">
+              <div class="art-label">LAB 001 <span>SIEM / ENDPOINT TELEMETRY</span></div>
+              <div class="mini-dashboard">
+                <div class="dash-sidebar"><b>◈</b><i></i><i></i><i></i><i></i></div>
+                <div class="dash-main"><div class="dash-head"><span>SECURITY OVERVIEW</span><b>● LIVE LAB</b></div><div class="dash-stats"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="dash-alert"><b>!</b><span>Suspicious process behavior</span><small>HIGH</small></div></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>DETECTION ENGINEERING</span><span>01 / 03</span></div>
+              <h3>Home SOC Lab <span class="title-sub">with Wazuh SIEM</span></h3>
+              <p>Built a small virtual network, simulated attack behaviors and tuned detections against endpoint telemetry.</p>
+              <div class="project-tags"><span>Wazuh</span><span>Sysmon</span><span>Atomic Red Team</span><span>MITRE ATT&CK</span></div>
+              <div class="project-card-bottom"><span class="result"><b>8/12 → 11/12</b> detections after rule tuning</span><button class="text-link open-project" data-project="soc">Open case <span>↗</span></button></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="analysis">
+            <div class="project-art art-phish">
+              <div class="art-label">LAB 002 <span>EMAIL THREAT TRIAGE</span></div>
+              <div class="mail-graphic"><div class="mail-window"><div class="mail-bar"><i></i><i></i><i></i><span>MESSAGE INSPECTOR</span></div><div class="mail-from">From: <b>account-update@sample.test</b></div><div class="mail-subject">Unusual sign-in activity</div><div class="mail-lines"><i></i><i></i><i></i></div><div class="mail-url"><span>↗</span> link destination inspection <b>!</b></div></div><div class="scan-ring"></div></div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>THREAT ANALYSIS</span><span>02 / 03</span></div>
+              <h3>Phishing Email Analysis <span class="title-sub">and Triage Playbook</span></h3>
+              <p>Reviewed sample messages, extracted indicators and shaped a repeatable Tier 1 decision workflow.</p>
+              <div class="project-tags"><span>SPF / DKIM / DMARC</span><span>CyberChef</span><span>URLScan</span></div>
+              <div class="project-card-bottom"><span class="result"><b>25 emails</b> triaged · ~8 min average</span><button class="text-link open-project" data-project="phishing">Open case <span>↗</span></button></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="detection response">
+            <div class="project-art art-splunk">
+              <div class="art-label">LAB 003 <span>WINDOWS SECURITY EVENTS</span></div>
+              <div class="terminal-art"><div class="terminal-head"><span>splunk-search.spl</span><span>● ● ●</span></div><div class="terminal-code"><p><em>index</em>=windows <em>EventCode</em>=4625</p><p>| <em>stats</em> count by src_ip</p><p>| <em>where</em> count &gt; 10</p><p class="terminal-highlight">| <em>sort</em> - count <span>▌</span></p></div><div class="terminal-output"><b>ALERT MATCH</b><span>Repeated failed logins detected</span></div></div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span>INCIDENT INVESTIGATION</span><span>03 / 03</span></div>
+              <h3>Brute-Force Detection <span class="title-sub">and Incident Report</span></h3>
+              <p>Investigated simulated password guessing, correlated Windows events and documented scope and response.</p>
+              <div class="project-tags"><span>Splunk SPL</span><span>Event IDs 4625 / 4624</span><span>ATT&CK T1110</span></div>
+              <div class="project-card-bottom"><span class="result"><b>1 successful login</b> confirmed in lab</span><button class="text-link open-project" data-project="splunk">Open case <span>↗</span></button></div>
+            </div>
+          </article>
+        </div>
+        <div class="section-footnote"><span class="footnote-mark">i</span> All scenarios shown are controlled lab exercises. Replace sample details and attach your own evidence before publishing.</div>
+      </div>
+    </section>
+
+    <section class="section competitions-section" id="competitions">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">02 / ADVERSARIAL PRACTICE</div><h2>Competitions & <span class="accent-text">CTFs.</span></h2></div>
+          <p>Timed challenges and team defense exercises that turn study into practical problem-solving.</p>
+        </div>
+        <div class="competition-grid">
+          <article class="competition-card">
+            <div class="comp-top"><span class="comp-type">INDIVIDUAL CTF / 2025</span><span class="comp-icon">⌘</span></div>
+            <h3>picoCTF 2025</h3>
+            <div class="placement"><strong>1,204<span>th</span></strong><span>of approximately 10,000 teams<br><b>Top 12% · 38 challenges solved</b></span></div>
+            <p>Two-week online capture-the-flag focused on solving security puzzles and finding challenge flags.</p>
+            <div class="comp-skills"><span>Forensics</span><span>Cryptography</span><span>Web</span><span>Reverse engineering</span></div>
+            <div class="learning-note"><b>Takeaway</b><p>Forensics was a strong area. File metadata and packet captures became faster to interpret; reverse engineering was identified as a study gap.</p></div>
+            <button class="text-link evidence-placeholder" data-placeholder="picoCTF scoreboard screenshot / write-up">Scoreboard & write-ups <span>↗</span></button>
+          </article>
+          <article class="competition-card">
+            <div class="comp-top"><span class="comp-type">TEAM DEFENSE / 1 DAY</span><span class="comp-icon">⌖</span></div>
+            <h3>Regional College Blue Team Defense Challenge</h3>
+            <div class="placement"><strong>2<span>nd</span></strong><span>place out of 14 teams<br><b>Team of four</b></span></div>
+            <p>Defended a simulated company network while a red team tested the environment.</p>
+            <div class="comp-skills"><span>Log monitoring</span><span>Detection</span><span>Hardening</span><span>Incident summaries</span></div>
+            <div class="learning-note"><b>Takeaway</b><p>Served as log monitor. Concise hourly updates helped teammates prioritize remediation; communication mattered alongside technical work.</p></div>
+            <button class="text-link evidence-placeholder" data-placeholder="Placement certificate / event page">Placement evidence <span>↗</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learning-section" id="learning">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">03 / PRACTICE TRACKER</div><h2>Practical <span class="accent-text">learning.</span></h2></div>
+          <p>Hands-on rooms, alerts and machines are tracked separately from formal credentials.</p>
+        </div>
+        <div class="learning-layout">
+          <div class="learning-summary"><span class="summary-kicker">LAB ACTIVITY</span><strong>134<span>+</span></strong><p>reported learning activities across platforms, based on the sample profile.</p><div class="summary-divider"></div><span class="summary-note">Practice builds familiarity; it is not a certification.</span></div>
+          <div class="platform-list">
+            <article class="platform-row"><div class="platform-logo thm">THM</div><div class="platform-info"><h3>TryHackMe <span class="platform-count">62 rooms</span></h3><p>SOC Level 1 path finished · SIEM basics, phishing, Windows/Linux fundamentals, threat intelligence</p><a href="#" data-placeholder="TryHackMe profile link">View profile <span>↗</span></a></div><div class="platform-arrow">↗</div></article>
+            <article class="platform-row"><div class="platform-logo ld">LD</div><div class="platform-info"><h3>Let's Defend <span class="platform-count">18 alerts</span></h3><p>Phishing, malware and brute-force alert triage in a SOC-style queue</p><a href="#" data-placeholder="Let's Defend profile link">View profile <span>↗</span></a></div><div class="platform-arrow">↗</div></article>
+            <article class="platform-row"><div class="platform-logo htb">HTB</div><div class="platform-info"><h3>Hack The Box <span class="platform-count">9 machines</span></h3><p>Starting Point · enumeration, web fundamentals and basic privilege escalation</p><a href="#" data-placeholder="Hack The Box profile link">View profile <span>↗</span></a></div><div class="platform-arrow">↗</div></article>
+            <article class="platform-row"><div class="platform-logo pico">pico</div><div class="platform-info"><h3>picoCTF <span class="platform-count">45 challenges</span></h3><p>Practice challenges in forensics, cryptography and web security</p><a href="#" data-placeholder="picoCTF profile link">View profile <span>↗</span></a></div><div class="platform-arrow">↗</div></article>
+          </div>
+        </div>
+        <div class="writeups-strip"><span><b>FIELD NOTES</b> Selected lab write-ups</span><a href="#" data-placeholder="Write-up 1 link">Write-up 01 ↗</a><a href="#" data-placeholder="Write-up 2 link">Write-up 02 ↗</a><a href="#" data-placeholder="Personal blog link">All notes ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section credentials-section" id="credentials">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">04 / FOUNDATIONS</div><h2>Certifications & <span class="accent-text">credentials.</span></h2></div>
+          <p>Structured learning that supports the practical work—not a substitute for it.</p>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-card"><div class="cert-top"><span>01</span><span class="cert-seal">S+</span></div><h3>CompTIA Security+</h3><p>Completed to establish the security fundamentals expected for an entry-level role.</p><div class="cert-topics">Threats · Network security · Risk · Incident response</div><a href="#" data-placeholder="CompTIA Security+ certificate / Credly link">Certificate evidence <span>↗</span></a></article>
+          <article class="cert-card"><div class="cert-top"><span>02</span><span class="cert-seal">G</span></div><h3>Google Cybersecurity Professional Certificate</h3><p>Structured introduction with practice using SIEM and Linux tools.</p><div class="cert-topics">Security fundamentals · Linux · SQL · Python · Incident response</div><a href="#" data-placeholder="Google certificate link">Certificate evidence <span>↗</span></a></article>
+          <article class="cert-card"><div class="cert-top"><span>03</span><span class="cert-seal">SC</span></div><h3>Microsoft SC-900</h3><p>Built familiarity with Microsoft security products used in many organizations.</p><div class="cert-topics">Identity · Defender · Sentinel basics · Compliance</div><a href="#" data-placeholder="Microsoft SC-900 certificate link">Certificate evidence <span>↗</span></a></article>
+        </div>
+        <p class="section-footnote"><span class="footnote-mark">i</span> The supplied profile lists these credentials as sample content. Add only certifications you have actually earned, with verifiable links.</p>
+      </div>
+    </section>
+
+    <section class="section community-section" id="community">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">05 / SHARED SECURITY</div><h2>Community & <span class="accent-text">impact.</span></h2></div>
+          <p>Security knowledge matters most when it helps other people make safer decisions.</p>
+        </div>
+        <div class="impact-grid">
+          <article class="impact-card"><div class="impact-number">4 <span>→</span> 18</div><h3>Built a school cyber club</h3><p>Founded and led weekly beginner CTF sessions, growing membership from four to eighteen in one year. Two members entered their first CTF.</p><span class="impact-label">CLUB LEADERSHIP</span></article>
+          <article class="impact-card"><div class="impact-number">15 <span>→</span> 41<small>/60</small></div><h3>Phishing awareness session</h3><p>Delivered a talk to 60 students. In a follow-up poll, correct identification of a fake login page increased from 15 to 41 students.</p><span class="impact-label">SECURITY EDUCATION</span></article>
+          <article class="impact-card"><div class="impact-number">10</div><h3>Enabled safer accounts</h3><p>Helped ten family members and neighbors enable MFA and shared a simple illustrated setup guide.</p><span class="impact-label">COMMUNITY SUPPORT</span></article>
+          <article class="impact-card"><div class="impact-number">06</div><h3>Published lab write-ups</h3><p>Documented six lab exercises in plain language to practice clear, reproducible technical communication.</p><span class="impact-label">KNOWLEDGE SHARING</span><a href="#" data-placeholder="Personal blog / write-ups URL">Read write-ups ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div><div class="eyebrow">06 / THE APPROACH</div><h2>Curious by nature.<br><span class="accent-text">Methodical by practice.</span></h2></div>
+        <div class="about-copy"><p>I became interested in cybersecurity after helping a family member recover a compromised email account. I wanted to understand how an intrusion happened—and what might have revealed it sooner.</p><p>I gravitate toward blue-team work: reading logs, tracing alerts to their cause and turning a noisy investigation into a clear report someone can act on. I value repeatable processes, honest findings and documenting what a detection missed as much as what it caught.</p><div class="currently"><div><span class="current-label">CURRENTLY BUILDING</span><b>Detection-rule library mapped to MITRE ATT&CK</b></div><div><span class="current-label">CURRENTLY LEARNING</span><b>Splunk SPL · Windows event analysis · Python log parsing</b></div></div></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-copy"><div class="eyebrow">07 / CONTACT</div><h2>Let’s talk <span class="accent-text">security.</span></h2><p>Interested in entry-level SOC work, blue-team collaboration or discussing a lab? Reach out.</p></div>
+        <div class="contact-links"><a href="#" data-placeholder="GitHub profile URL"><span>GitHub</span><b>↗</b></a><a href="#" data-placeholder="LinkedIn profile URL"><span>LinkedIn</span><b>↗</b></a><a href="mailto:your.email@example.com" data-placeholder="your.email@example.com"><span>Email</span><b>↗</b></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">JR<span>_</span></span><span class="brand-name">JORDAN RIVERA <small>SECURITY LAB</small></span></a><span>Built with HTML, CSS & JavaScript · Hosted on GitHub Pages</span><a href="#home">Back to top ↑</a></div><div class="container footer-disclaimer">Sample portfolio content is fictional. Replace all sample identity, metrics, links and evidence with accurate personal information.</div></footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><span class="eyebrow">PROJECT CASE FILE</span><button class="dialog-close" aria-label="Close project details">×</button></div>
+    <div class="dialog-content" id="dialog-content"></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
